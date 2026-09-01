@@ -1,5 +1,5 @@
 import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
+import Footer from "../components/footer";
 import CategoryCard from "@/components/CategoryCard";
 import { Button } from "@/components/ui/button";
 import { Smartphone, Home, Car, UtensilsCrossed, TrendingUp, ShieldCheck, Truck } from "lucide-react";
